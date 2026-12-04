@@ -1,1 +1,1 @@
-ت# power-soft-pg-verify
+# power-soft-pg-verify
